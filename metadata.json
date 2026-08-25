@@ -1,0 +1,6 @@
+{
+  "name": "الشريف لتصميم وتطوير المواقع",
+  "description": "معرض أعمال وخدمات تصميم وبرمجة المواقع الاحترافية - الشريف",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
