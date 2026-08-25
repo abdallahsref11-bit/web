@@ -68,7 +68,7 @@ export function AboutSection() {
               <div className="flex items-center gap-4 mb-6">
                 <div className="relative">
                   <div className="w-20 h-20 rounded-2xl bg-black border-2 border-[#D4AF37]/50 flex items-center justify-center shadow-lg">
-                    <span className="text-3xl font-black text-[#D4AF37] font-serif">ع</span>
+                    <span className="text-3xl font-black text-[#D4AF37] font-serif">ش</span>
                   </div>
                   <div className="absolute -bottom-1 -right-1 w-6 h-6 rounded-full bg-emerald-500 border-2 border-[#121212] flex items-center justify-center">
                     <span className="w-2 h-2 rounded-full bg-white animate-pulse" />

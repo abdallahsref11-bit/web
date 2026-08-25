@@ -48,7 +48,7 @@ export function HeroSection() {
               <div className="mb-4 flex items-center gap-2.5">
                 <div className="w-8 h-[2px] bg-[#D4AF37]"></div>
                 <span className="text-[#D4AF37] text-xs tracking-wider font-bold uppercase font-mono">
-                  استوديو التطوير والتصميم الرقمي الفاخر
+                  استوديو التطوير والتصميم الرقمي الاحترافي
                 </span>
               </div>
 
@@ -56,13 +56,13 @@ export function HeroSection() {
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white leading-[1.25] tracking-tight">
                 الشريف <br />
                 <span className="gold-gradient-text block mt-1.5 text-2xl sm:text-3xl lg:text-4xl">
-                  نحول أفكار مشاريعك إلى منصات رقمية ملكية
+                  نحول أفكار مشاريعك إلى منصات رقمية متكاملة وسريعة
                 </span>
               </h1>
 
               {/* Sub-description */}
               <p className="mt-5 text-gray-300 text-sm sm:text-base leading-relaxed max-w-xl font-normal">
-                تصميم وبرمجة مواقع ومتاجر وتطبيقات إلكترونية مخصصة 100% تجمع بين الفخامة البصرية، وسرعة الاستجابة، وتجربة المستخدم السلسة لزيادة مبيعاتك وبناء الثقة الفورية.
+                تصميم وبرمجة مواقع ومتاجر وتطبيقات إلكترونية مخصصة 100% تجمع بين الأناقة والجاذبية، وسرعة الاستجابة، وتجربة المستخدم السلسة لزيادة مبيعاتك وبناء الثقة الفورية.
               </p>
 
               {/* Key Value Points */}

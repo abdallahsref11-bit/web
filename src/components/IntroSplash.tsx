@@ -75,7 +75,7 @@ export function IntroSplash({ onComplete }: IntroSplashProps) {
             >
               <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#D4AF37]/10 border border-[#D4AF37]/30 text-[#D4AF37] text-xs font-semibold">
                 <Code2 className="w-3.5 h-3.5 text-[#D4AF37]" />
-                <span>استوديو التطوير والتصميم الرقمي الفاخر</span>
+                <span>استوديو التطوير والتصميم الرقمي الاحترافي</span>
               </div>
 
               <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
